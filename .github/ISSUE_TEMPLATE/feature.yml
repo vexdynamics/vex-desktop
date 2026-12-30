@@ -1,0 +1,19 @@
+name: Suggestion
+description: Something VEX should do, or do better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to do?
+      description: The situation, rather than the button.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could it work?
+  - type: textarea
+    id: now
+    attributes:
+      label: How do you manage today?

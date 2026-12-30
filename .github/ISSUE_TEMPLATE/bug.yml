@@ -1,0 +1,47 @@
+name: Something does not work
+description: Report a problem with VEX Desktop
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public.** Leave out private messages, invite links, hosting codes, backups and keys, also in screenshots.
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: At the end of the settings.
+      placeholder: 0.1.0-beta.1
+    validations:
+      required: true
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package
+      options:
+        - Windows, installer
+        - Windows, portable
+        - Linux, AppImage
+        - Linux, Debian package
+        - Linux, archive
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: System
+      placeholder: Windows 11 24H2, or Ubuntu 24.04 with GNOME on Wayland
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what came instead? Does it happen each time?
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Screenshots or error messages, without anything private.

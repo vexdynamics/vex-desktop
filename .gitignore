@@ -1,0 +1,5 @@
+*.exe
+*.zip
+*.deb
+*.AppImage
+*.tar.gz

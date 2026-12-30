@@ -1,0 +1,12 @@
+VEX Desktop
+Copyright (c) 2026 VexDynamics. All rights reserved.
+
+You may download, install and use this beta version free of charge, and pass on
+the unchanged packages. No other rights are granted.
+
+This is beta software. It is provided "as is", without warranty of any kind, and
+VexDynamics is not liable for damage that follows from its use, as far as the law
+allows that.
+
+The libraries of others in this program have licences of their own, which are in
+THIRD-PARTY-LICENSES.txt.
