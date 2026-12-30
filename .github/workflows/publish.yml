@@ -1,0 +1,53 @@
+# Publishes a release whose files VexDynamics has pushed to a branch `incoming/vVERSION`.
+# `incoming/check-N` tries the way without publishing anything. The branch is deleted in any case.
+name: Publish
+on:
+  push:
+    branches: ['incoming/**']
+permissions:
+  contents: write
+concurrency: { group: publish, cancel-in-progress: false }
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the files
+        run: |
+          set -euo pipefail
+          name=${BRANCH#incoming/}
+          cd incoming
+          case "$name" in
+            check-*)
+              [[ "$name" =~ ^check-[0-9A-Za-z-]+$ ]]
+              expected="SHA256SUMS check.txt" ;;
+            *)
+              [[ "$name" =~ ^v[0-9]+\.[0-9]+\.[0-9]+(-(beta|rc)\.[0-9]+)?$ ]]
+              expected="SHA256SUMS VEX-Linux-amd64.deb VEX-Linux-x86_64.AppImage VEX-Linux-x86_64.tar.gz VEX-Windows-x64-Portable.zip VEX-Windows-x64-Setup.exe notes.md release.json"
+              [ "$(jq -r .tag release.json)" = "$name" ]
+              if gh release view "$name" >/dev/null 2>&1; then echo "$name is out already"; exit 1; fi ;;
+          esac
+          [ "$(LC_ALL=C ls -A | xargs)" = "$expected" ] || { echo "other files than expected"; ls -A; exit 1; }
+          sha256sum --strict -c SHA256SUMS
+          # Each package has to be in the list.
+          for f in VEX-* check.txt; do [ ! -e "$f" ] || grep -q "  $f\$" SHA256SUMS; done
+      - name: Publish
+        if: startsWith(github.ref_name, 'incoming/v')
+        run: |
+          set -euo pipefail
+          tag=${BRANCH#incoming/}
+          title=$(sed -E 's/^v//; s/-beta\./ Beta /; s/-rc\./ Release Candidate /' <<<"$tag")
+          pre=(); case "$tag" in *-*) pre=(--prerelease) ;; esac
+          mv incoming/notes.md notes.md
+          # A draft until everything is there.
+          gh release create "$tag" --target main --draft "${pre[@]}" --title "VEX Desktop $title" --notes-file notes.md incoming/*
+          gh release edit "$tag" --draft=false
+      - name: Remove the branch
+        if: always()
+        run: git push -q origin --delete "$BRANCH"
