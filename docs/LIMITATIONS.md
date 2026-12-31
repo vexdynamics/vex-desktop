@@ -16,7 +16,7 @@
 - How a community looks, and whether it can be found, can only be set for open ones: the server would have to read it.
 - A bot answers only while VEX is open on the computer where it runs.
 - No voice, no video.
-- The feed is public: everyone on the server can read it. Posting needs membership in any community there. Posts cannot be deleted, and single posts cannot be removed by moderators yet.
+- The feed is public: everyone on the server can read it. Posting needs membership in any community there. Deleting your own post erases it on your computer and the server at once. Moderators cannot remove single posts of others yet.
 - Private or open is decided when a community is created.
 
 **Identity**
