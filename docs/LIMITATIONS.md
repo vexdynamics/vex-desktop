@@ -1,4 +1,4 @@
-# Known limitations of 0.1.0 Beta 1
+# Known limitations of 0.1.0 Beta 2
 
 **Platforms**
 
@@ -6,13 +6,17 @@
 - The packages are not signed. Windows warns about an unknown publisher.
 - VEX does not update itself, and does not tell you of new versions.
 - Notifications are shown inside the app only.
+- On Linux with Wayland, the desktop decides where small chats appear and whether they stay above other windows.
 
 **Communities**
 
 - New communities on the server of VexDynamics need a hosting code.
-- No avatars, no pictures for communities, no separate field for a description.
-- No public list of communities. You need an invite link.
+- No avatars.
+- Explore shows the communities of one server, and only those whose owners chose to be listed.
+- How a community looks, and whether it can be found, can only be set for open ones: the server would have to read it.
+- A bot answers only while VEX is open on the computer where it runs.
 - No voice, no video.
+- The feed is public: everyone on the server can read it. Posting needs membership in any community there. Posts cannot be deleted, and single posts cannot be removed by moderators yet.
 - Private or open is decided when a community is created.
 
 **Identity**

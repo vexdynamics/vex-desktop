@@ -2,7 +2,9 @@
 
 ## Join
 
-Open an invite link, or choose *Join a community* and paste it. For a private community, someone there has to let you in: send them the link that VEX shows you.
+Choose *Explore* to find public communities by name, description or channel. *Preview* shows one before you join.
+
+Or open an invite link, or choose *Join a community* and paste it. For a private community, someone there has to let you in: send them the link that VEX shows you.
 
 ## Create your own
 
@@ -26,6 +28,26 @@ Afterwards you are in #general, and its invite link is on your clipboard.
 - Click a member to write to them, make them an officer, or remove them. Officers can invite, admit and moderate.
 - *More* on a message or post has what you may do with it, such as hiding it as a moderator.
 
+## Give it a face
+
+*Community settings…*, above the channels, has:
+
+- **Appearance**: name, description, logo, banner, accent color, a welcome and rules for the front page, and addons that you recommend. Nobody gets anything installed by it.
+- **Channels**: names, order, categories and icons.
+- **Template**: a starting point with channels and words. It only adds to what is there, and nothing happens before *Save*.
+- **Discovery**: *Public* lists it under *Explore*, *Unlisted* leaves it to those who have the link. Every community is unlisted until you change it. You choose which channel names people can search for. Private channels are never listed.
+- **Bots & addons**.
+
+All but channels and bots are for open communities. A private one is encrypted, and its server knows none of this.
+
+## Bots
+
+*Community settings…*, *Bots & addons*, *Create a bot*. Take VexHelper, which answers `!help`, `!rules` and `!ping`, or write a script of your own. Choose the channels where it works. It runs on your computer while VEX is open; everybody sees that it is yours, and whether it is online.
+
+## Small chats
+
+*Pop out*, above a conversation, keeps it in a small window above everything else, also while VEX is minimized. Right-click a channel or a person for the same. Under *Settings* you can let direct messages open one by themselves.
+
 ## Not there yet
 
-Pictures for communities and people, a public list of communities, and voice or video.
+Pictures for people, and voice or video.

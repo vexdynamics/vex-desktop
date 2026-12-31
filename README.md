@@ -4,8 +4,8 @@
 
 VEX is a lightweight, distributed communication platform combining real-time chat, communities, social feeds, forums and file sharing.
 
-**[Download for Windows](https://github.com/vexdynamics/vex-desktop/releases/download/v0.1.0-beta.1/VEX-Windows-x64-Setup.exe)** ·
-**[Download for Linux](https://github.com/vexdynamics/vex-desktop/releases/download/v0.1.0-beta.1/VEX-Linux-x86_64.AppImage)** ·
+**[Download for Windows](https://github.com/vexdynamics/vex-desktop/releases/download/v0.1.0-beta.2/VEX-Windows-x64-Setup.exe)** ·
+**[Download for Linux](https://github.com/vexdynamics/vex-desktop/releases/download/v0.1.0-beta.2/VEX-Linux-x86_64.AppImage)** ·
 [Web app](https://chat.vexdynamics.com) ·
 [All releases](https://github.com/vexdynamics/vex-desktop/releases) ·
 [vexdynamics.com/vex](https://vexdynamics.com/vex)
