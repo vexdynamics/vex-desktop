@@ -4,12 +4,11 @@
 
 VEX is a lightweight, distributed communication platform combining real-time chat, communities, social feeds, forums and file sharing.
 
-**[Open the web app](https://chat.vexdynamics.com)** ·
+**[Download for Windows](https://github.com/vexdynamics/vex-desktop/releases/download/v0.1.0-beta.4/VEX-Windows-x64-Setup.exe)** ·
+**[Download for Linux](https://github.com/vexdynamics/vex-desktop/releases/download/v0.1.0-beta.4/VEX-Linux-x86_64.AppImage)** ·
+[Web app](https://chat.vexdynamics.com) ·
 [All releases](https://github.com/vexdynamics/vex-desktop/releases) ·
 [vexdynamics.com/vex](https://vexdynamics.com/vex)
-
-> [!IMPORTANT]
-> **Beta 3 and earlier cannot connect any more.** The server and the web app speak a newer protocol since 2 January 2027. Until the next version of VEX Desktop is out, use the [web app](https://chat.vexdynamics.com).
 
 ![A community in VEX Desktop](images/chat.png)
 
@@ -45,7 +44,7 @@ There is no version for macOS, phones or ARM computers yet. The [web app](https:
 
 1. **Start VEX** and choose *Create new identity*. Do you use the web app already? Then [bring your identity from there](docs/IDENTITY.md#from-the-web-app).
 2. **Join a community** with an invite link, or [create your own](docs/COMMUNITIES.md). To be carried by the server of VexDynamics, a new community needs a hosting code while that is in private beta.
-3. **Save a backup** of your identity: *Settings*, *Export identity*. Nobody can reset it for you.
+3. **Write down your recovery words**, or save a backup: *Settings*, *Recovery*. Nobody can reset your identity for you.
 
 ## Help
 

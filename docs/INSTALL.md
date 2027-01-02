@@ -53,7 +53,7 @@ This shows that your download is the file that was published here. It is not a s
 
 ## Updates
 
-VEX does not update itself. Close it, then install the new version over the old one. Your identity, messages and settings stay.
+VEX does not update itself. Close it, then install the new version over the old one. Your identity, messages and settings stay, with one exception: what Beta 3 or earlier stored cannot be opened. VEX asks then whether to start over, and removes nothing unless you agree.
 
 ## Your data
 
@@ -66,7 +66,7 @@ Do not copy this folder to a second computer to use both; [restore a backup](IDE
 
 ## What VEX lends
 
-Files are shared among members. For that, VEX may use up to about 1 GB of your disk to hold encrypted parts of files that members of your communities share. It cannot read them. Change the amount, or set it to nothing, under *Settings*, *Storage and swarm*.
+Files are shared among members. For that, VEX may use up to about 1 GB of your disk to hold encrypted parts of files that members of your communities share. It cannot read them. Change the amount, or set it to nothing, under *Settings*, *Swarm Contribution*.
 
 ## Removing VEX
 

@@ -1,6 +1,6 @@
 # Your identity
 
-In VEX you are a key, not an account. It is made on your computer, and nobody else has it: not VexDynamics, and not the server you use. So nobody can reset it either. **Keep a backup.**
+In VEX you are a key, not an account. It is made on your computer, and nobody else has it: not VexDynamics, and not the server you use. So nobody can reset it either. **Keep your recovery words, or a backup.**
 
 ![The first start](../images/start.png)
 
@@ -25,6 +25,10 @@ Already set up VEX Desktop with another identity? Each data folder holds one. Re
 *Settings*, *Export identity*, *Save backup*. The file has your key and the list of your communities, encrypted with the passphrase you choose. It does not have your messages. Keep it somewhere else than on this computer. It works in the web app too.
 
 Whoever has the file and its passphrase can act as you. If that happens, there is no way to change the key yet: tell the communities you are in.
+
+## Recovery words
+
+*Settings*, *Recovery* shows 24 words that are your identity. Write them on paper, and give them to nobody. With them, *Restore with 24 recovery words* at the first start of VEX on any computer makes you the same person again. Messages are not in them: communities send theirs again, as far as their servers have them.
 
 ## More than one device
 
